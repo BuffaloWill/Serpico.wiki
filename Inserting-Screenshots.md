@@ -4,7 +4,7 @@ Step 1:
  
 Upload the screenshot to the Attachment tab
 
-![Attachments](https://raw.githubusercontent.com/wiki/MooseDojo/Serpico/images/finding_sqli.png)
+![Attachments]()
 
 Warning: 
 - The file must be a png or jpg
@@ -17,7 +17,7 @@ Go into the finding and insert the screenshot surrounded by [!! !!]
 [!! sqli.png !!]
 ```
 
-![](http://imgur.com/KH7m2Uc)
+![](https://raw.githubusercontent.com/wiki/MooseDojo/Serpico/images/finding_sqli.png)
 
 Step 3:
 
