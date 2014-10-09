@@ -1,0 +1,21 @@
+## Inserting Screenshots
+
+Step 1:
+ 
+Upload the screenshot to the Attachment tab
+
+Warning: 
+- The file must be a png or jpg
+- The description must end in .png or .jpg. This is done so that MS can understand how to interpret the file.
+
+Step 2: 
+
+Go into the finding and insert the screenshot surrounded by [!! !!]
+```
+[!! sqli.png !!]
+```
+
+Step 3:
+
+Click Preview Finding to view the image or generate the report
+
