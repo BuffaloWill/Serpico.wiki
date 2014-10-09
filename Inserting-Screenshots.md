@@ -23,4 +23,4 @@ Step 3:
 
 Click Preview Finding to view the image or generate the report
 
-
+![](https://raw.githubusercontent.com/wiki/MooseDojo/Serpico/images/docx_sql\ injection.png)
