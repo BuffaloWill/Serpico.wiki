@@ -12,7 +12,7 @@ Warning:
 
 Step 2: 
 
-Go into the finding and insert the screenshot surrounded by [!! !!]
+Go into the finding and insert the screenshot name (description) surrounded by [!! !!]
 ```
 [!! sqli.png !!]
 ```
