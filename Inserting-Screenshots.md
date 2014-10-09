@@ -4,7 +4,7 @@ Step 1:
  
 Upload the screenshot to the Attachment tab
 
-![Attachments](https://raw.githubusercontent.com/wiki/MooseDojo/Serpico/images/attachment.png)
+![Attachments](https://raw.githubusercontent.com/wiki/MooseDojo/Serpico/images/attachments.png)
 
 Warning: 
 - The file must be a png or jpg
