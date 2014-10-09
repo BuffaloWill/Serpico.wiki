@@ -4,7 +4,7 @@ Step 1:
  
 Upload the screenshot to the Attachment tab
 
-![](http://imgur.com/Z1isd0D,4uMluD8,5TrNz4w#1)
+![Attachments](http://imgur.com/Z1isd0D,4uMluD8,5TrNz4w#1)
 
 Warning: 
 - The file must be a png or jpg
