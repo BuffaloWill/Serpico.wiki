@@ -4,7 +4,7 @@ Step 1:
  
 Upload the screenshot to the Attachment tab
 
-![Attachments](http://imgur.com/Z1isd0D,4uMluD8,5TrNz4w#1)
+![Attachments](https://raw.githubusercontent.com/wiki/MooseDojo/Serpico/images/finding_sqli.png)
 
 Warning: 
 - The file must be a png or jpg
