@@ -9,6 +9,7 @@ Upload the screenshot to the Attachment tab
 Warning: 
 - The file must be a png or jpg
 - The description must end in .png or .jpg. This is done so that MS can understand how to interpret the file.
+- Keep the description simple; letters and numbers only. No -,_,%,etc. 
 
 Step 2: 
 
