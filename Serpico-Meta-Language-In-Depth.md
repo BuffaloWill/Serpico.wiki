@@ -108,3 +108,32 @@ The "." above means the paragraph variable from the 'overview/paragraph' for loo
 __∆__ - End for each
 
 __¥__ - End if statement
+
+
+The following are the components of a finding that are accessible. For example in:
+```
+¬report/findings_list/findings¬
+πtitleπ
+∆
+```
+Attribute List:
+```
+title
+damage
+reproducability
+exploitability
+affected_users
+discoverability
+effort
+type
+dread_total
+overview
+poc
+remediation
+notes
+assessment_type
+references
+risk
+affected_hosts
+presentation_points
+```
