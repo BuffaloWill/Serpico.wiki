@@ -37,7 +37,7 @@ More complicated examples:
 [Import VulnDB Into Serpico Template Database](https://gist.github.com/BuffaloWill/48b9cc74273b266d280e)
 
 ## API 
-For now the API is read only offering access to reports and findings only. In the future this maybe expanded. The following is a simple example to print out all reports and findings using the API:
+For now the API is read only and offers access to reports and findings (see specification below for more info). In the future this maybe expanded. The following is a simple example to print out all reports and findings using the API:
 ```
 # This script outputs a list of report names and findings for each report
 
