@@ -52,8 +52,9 @@ host = "127.0.0.1:8443"
 response = Unirest.post "https://#{host}/v1/session",
                         headers:{ "Accept" => "application/json" },
                         parameters:creds
-if response.body == ""
+if response.body.size < 10
 	puts "|-| Unknown API Authentication error, please verify credentials"
+	exit
 end
 
 # Set the api key
@@ -85,3 +86,19 @@ This script can be run from anywhere:
 ```
 ~/> ruby scripts/list_reports_api.rb
 ```
+
+## API Endpoints
+
+#### /v1/session
+* Input: username, password
+* Output: session_id
+* Failed Auth: Blank Response
+
+#### /v1/reports
+* Input: session
+* Optional Input: report_id
+* Output: reports
+
+#### /v1/findings
+* Input: session, report_id
+* Output: findings
