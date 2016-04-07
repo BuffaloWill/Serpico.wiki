@@ -5,46 +5,47 @@ Todo
 Skip to the bottom for easy cut and paste. 
 
 1. Install Docker
-
-On Ubuntu
-
-``` apt-get install -y docker.io ```
+   
+  On Ubuntu
+  
+  ``` apt-get install -y docker.io ```
 
 2. Create the Serpico Docker Image Directory
-
-``` 
-mkdir SerpicoDockerImage
-cd SerpicoDockerImage
-```
+  
+  ``` 
+  mkdir SerpicoDockerImage
+  cd SerpicoDockerImage
+  ```
 
 3. Download the Dockerfile from Gist
 
-```
-curl -o Dockerfile https://gist.githubusercontent.com/BuffaloWill/c475a823c81b869a45848358c62e5624/raw/2373348c427f7f77e86cd2b1c644083a7fbc6d7d/gistfile1.txt
-```
+  ```
+  curl -o Dockerfile https://gist.githubusercontent.com/BuffaloWill/c475a823c81b869a45848358c62e5624/raw/2373348c427f7f77e86cd2b1c644083a7fbc6d7d/gistfile1.txt
+  ```
 
 4. Build the Image
-```
-docker build -t serpico_local .
-```
+
+  ```
+  docker build -t serpico_local .
+  ```
 
 5. Run
  
-```
-docker run -it serpico_local /bin/bash -l
-```
+  ```
+  docker run -it serpico_local /bin/bash -l
+  ```
 
 6. Start Serpico
 
-If you didn't note the administrator password during the build you will want to change the admin pass first:
+  If you didn't note the administrator password during the build you will want to change the admin pass first:
 
-``` echo -e "\n" | ruby scripts/manager_user.rb -u administrator -p MYPASSWORD ```
+  ``` ruby scripts/manager_user.rb -u administrator -p MYPASSWORD ```
 
-Start Serpico
+  Start Serpico
 
-```
-ruby serpico.rb
-```
+  ```
+  ruby serpico.rb
+  ```
 
 ### TLDR: Copy+Paste Build Your Own 
 ```
