@@ -1,0 +1,58 @@
+## DockerHub Image (Easiest)
+Todo 
+
+## Roll your own Docker Image
+Skip to the bottom for easy cut and paste. 
+
+* Install Docker
+
+On Ubuntu
+
+``` apt-get install -y docker.io ```
+
+* Create the Serpico Docker Image Directory
+
+``` 
+mkdir SerpicoDockerImage
+cd SerpicoDockerImage
+```
+
+* Download the Dockerfile from Gist
+
+```
+curl -o Dockerfile https://gist.githubusercontent.com/BuffaloWill/c475a823c81b869a45848358c62e5624/raw/2373348c427f7f77e86cd2b1c644083a7fbc6d7d/gistfile1.txt
+```
+
+* Build the Image
+```
+docker build -t serpico_local .
+```
+
+* Run
+ 
+```
+docker run -it serpico_local /bin/bash -l
+```
+
+* Start Serpico
+
+If you didn't note the administrator password during the build you will want to change the admin pass first:
+
+``` echo -e "\n" | ruby scripts/manager_user.rb -u administrator -p MYPASSWORD ```
+
+Start Serpico
+
+```
+ruby serpico.rb
+```
+
+### Copy+Paste Build Your Own Script
+```
+apt-get install -y docker.io
+mkdir SerpicoDockerImage
+cd SerpicoDockerImage
+curl -o Dockerfile https://gist.githubusercontent.com/BuffaloWill/c475a823c81b869a45848358c62e5624/raw/2373348c427f7f77e86cd2b1c644083a7fbc6d7d/gistfile1.txt
+docker build -t serpico_local .
+docker run -it serpico_local /bin/bash -l
+ruby serpico.rb
+```
