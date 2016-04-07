@@ -46,7 +46,7 @@ Start Serpico
 ruby serpico.rb
 ```
 
-### Copy+Paste Build Your Own Script
+### TLDR: Copy+Paste Build Your Own 
 ```
 apt-get install -y docker.io
 mkdir SerpicoDockerImage
