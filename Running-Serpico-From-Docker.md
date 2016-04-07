@@ -4,37 +4,37 @@ Todo
 ## Roll your own Docker Image
 Skip to the bottom for easy cut and paste. 
 
-* Install Docker
+1. Install Docker
 
 On Ubuntu
 
 ``` apt-get install -y docker.io ```
 
-* Create the Serpico Docker Image Directory
+2. Create the Serpico Docker Image Directory
 
 ``` 
 mkdir SerpicoDockerImage
 cd SerpicoDockerImage
 ```
 
-* Download the Dockerfile from Gist
+3. Download the Dockerfile from Gist
 
 ```
 curl -o Dockerfile https://gist.githubusercontent.com/BuffaloWill/c475a823c81b869a45848358c62e5624/raw/2373348c427f7f77e86cd2b1c644083a7fbc6d7d/gistfile1.txt
 ```
 
-* Build the Image
+4. Build the Image
 ```
 docker build -t serpico_local .
 ```
 
-* Run
+5. Run
  
 ```
 docker run -it serpico_local /bin/bash -l
 ```
 
-* Start Serpico
+6. Start Serpico
 
 If you didn't note the administrator password during the build you will want to change the admin pass first:
 
