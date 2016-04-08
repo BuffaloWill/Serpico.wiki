@@ -1,6 +1,8 @@
 ## DockerHub Image (Easiest)
 
-At the terminal (on a system with docker installed) ```docker pull ncolyer/serpico```
+At the terminal (on a system with docker installed) 
+
+```docker pull ncolyer/serpico```
 
 ## Roll your own Docker Image
 Skip to the bottom for easy cut and paste. 
