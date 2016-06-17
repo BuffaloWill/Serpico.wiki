@@ -10,6 +10,11 @@
   docker run docker run -it ncolyer/serpico /bin/bash -l
   ruby scripts/first_time.rb
   ```
+3. Start Serpico
+  
+  ```
+  ruby serpico.rb
+  ```
 
 ## Roll your own Docker Image
 Skip to the bottom for easy cut and paste. 
