@@ -1,8 +1,15 @@
 ## DockerHub Image (Easiest)
 
-At the terminal (on a system with docker installed) 
+1. At the terminal (on a system with docker installed) 
 
-```docker pull ncolyer/serpico```
+  ```docker pull ncolyer/serpico```
+
+2. Run the first time setup script:
+
+  ```
+  docker run docker run -it ncolyer/serpico /bin/bash -l
+  ruby scripts/first_time.rb
+  ```
 
 ## Roll your own Docker Image
 Skip to the bottom for easy cut and paste. 
