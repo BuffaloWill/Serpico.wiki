@@ -7,7 +7,7 @@
 2. Run the first time setup script:
 
   ```
-  docker run docker run -it ncolyer/serpico /bin/bash -l
+  docker run -it ncolyer/serpico /bin/bash -l
   ruby scripts/first_time.rb
   ```
 3. Start Serpico
