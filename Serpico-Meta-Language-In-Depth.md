@@ -73,6 +73,14 @@ __∞__ - Substituition variable inside of a for loop inside of a table. Only us
 
 Renders a new table row with the title for every finding with a DREAD total greater than 35.
 ```
+**NOTE**: You can create multiple lines inside of a table element with the for loop. For example to list the affected_hosts for a finding inside of a table:
+
+æreport/findings_list/findings:::DREAD_TOTAL>35æ 
+
+|title|affected hosts|
+|--------|-----------|
+|∞title∞|¬affected_hosts/paragraph¬π.π∆|
+
 
 __†__ - if conditional
 ```
