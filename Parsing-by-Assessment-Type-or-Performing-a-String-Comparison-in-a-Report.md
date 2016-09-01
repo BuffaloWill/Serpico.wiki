@@ -9,7 +9,7 @@ FINDINGS
 
 To perform the same function inside of a table:
 ```
-æfindings_list/findings:::risk<5:::translate(assessment_type,$up,$low)=translate('external',$up,$low)æ ∞title∞
+æreport/findings_list/findings:::risk<5:::translate(assessment_type,$up,$low)=translate('external',$up,$low)æ ∞title∞
 ```
 
 Overall the translate() function can be used for string comparison.
