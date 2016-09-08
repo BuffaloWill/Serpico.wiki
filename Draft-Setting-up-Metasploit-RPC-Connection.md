@@ -1,4 +1,5 @@
 Use the following to configure the Metasploit RPC connector under Serpico:
+
 1. Logged in as an Administrator, Under the "Maintenance Menu" on the Left hand side of the screen, select "Modify Configuration"
 
 2. Make sure "vulnmap" is enabled.
