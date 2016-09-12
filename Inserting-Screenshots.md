@@ -1,4 +1,4 @@
-** This feature is experimental and your mileage will vary; if you are having issues try out the tests in troubleshooting **
+## This feature is experimental and your mileage will vary
 
 ## Inserting Screenshots
 
