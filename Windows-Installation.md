@@ -6,6 +6,7 @@
 ```
 git clone https://github.com/SerpicoProject/Serpico.git
 ```
+
 4. Change directory and Modify the Gemfile
 ```
 cd Serpico
