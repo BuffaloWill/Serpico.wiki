@@ -1,6 +1,7 @@
 * Basics
   * Installation
     * [Docker] (https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker)
+    * [Windows Installation] (https://github.com/SerpicoProject/Serpico/wiki/Windows-Installation)
     * [Developer Build] (https://github.com/SerpicoProject/Serpico/wiki/Developer-Build)
   * [Adding Other Users to a Report] (https://github.com/SerpicoProject/Serpico/wiki/Adding-Other-Users-To-A-Report)
   * [Import Vulnerability Scan Data] (https://github.com/SerpicoProject/Serpico/wiki/Import-Vulnerability-Scan-Data)
