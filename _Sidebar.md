@@ -11,6 +11,7 @@
 * Advanced
   * [Serpico Meta Language] (https://github.com/SerpicoProject/Serpico/wiki/Serpico-Meta-Language-In-Depth)
   * [User Defined Variables] (https://github.com/SerpicoProject/Serpico/wiki/User-Defined-Variables) 
+  * [Finding Markup] (https://github.com/SerpicoProject/Serpico/wiki/Finding-Markup)
 * Automation
   * [Automating Serpico] (https://github.com/SerpicoProject/Serpico/wiki/Automating-Serpico)
 * [Getting Help] (https://github.com/SerpicoProject/Serpico/wiki/Getting-Help)
