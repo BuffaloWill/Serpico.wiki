@@ -5,7 +5,7 @@
     * [Developer Build] (https://github.com/SerpicoProject/Serpico/wiki/Developer-Build)
   * [Adding Other Users to a Report] (https://github.com/SerpicoProject/Serpico/wiki/Adding-Other-Users-To-A-Report)
   * [Import Vulnerability Scan Data] (https://github.com/SerpicoProject/Serpico/wiki/Import-Vulnerability-Scan-Data)
-  * [Setting up Metasploit Connection] (https://github.com/SerpicoProject/Serpico/wiki/Draft-Setting-up-Metasploit-RPC-Connection)
+  * [Setting up Metasploit Connection] (https://github.com/SerpicoProject/Serpico/wiki/Setting-up-Metasploit-RPC-Connection)
   * [Inserting Screenshots] (https://github.com/SerpicoProject/Serpico/wiki/Inserting-Screenshots)
   * [Parsing by Assessment Type or String Comparison in a Report] (https://github.com/SerpicoProject/Serpico/wiki/Parsing-by-Assessment-Type-or-Performing-a-String-Comparison-in-a-Report)
 * Advanced
