@@ -32,7 +32,7 @@ You must have MSF RPC working before moving on.
 4. Configure Metasploit RPC Settings:
 <kbd>[[images/setup_workspace_4.png]]</kbd>
 
-5. To test the Metasploit connection, select "Hosts" under "Metasploit Data management" menu on the left (when editing a report). If hosts exist in your workspace, they will be displayed in Serpico. If you get an error double check Serpico can communicate with the msfrpcd listener.  
+5. To test the Metasploit connection, select "Hosts" under "Metasploit Data management" menu on the left (when editing a report). If hosts exist in your workspace, they will be displayed in Serpico. If you get an error, double check that Serpico can communicate with the msfrpcd listener.  
 <kbd>[[images/hosts_and_vulns.png]]</kbd>
 
 Example of hosts information:  
