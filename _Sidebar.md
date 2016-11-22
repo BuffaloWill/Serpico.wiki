@@ -8,6 +8,7 @@
   * [Setting up Metasploit Connection] (https://github.com/SerpicoProject/Serpico/wiki/Setting-up-Metasploit-RPC-Connection)
   * [Inserting Screenshots] (https://github.com/SerpicoProject/Serpico/wiki/Inserting-Screenshots)
   * [Parsing by Assessment Type or String Comparison in a Report] (https://github.com/SerpicoProject/Serpico/wiki/Parsing-by-Assessment-Type-or-Performing-a-String-Comparison-in-a-Report)
+  * [Plug-Ins] (https://github.com/SerpicoProject/Serpico/wiki/Plug-ins)
 * Advanced
   * [Serpico Meta Language] (https://github.com/SerpicoProject/Serpico/wiki/Serpico-Meta-Language-In-Depth)
   * [User Defined Variables] (https://github.com/SerpicoProject/Serpico/wiki/User-Defined-Variables) 
