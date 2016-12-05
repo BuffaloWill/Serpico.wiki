@@ -56,8 +56,8 @@ To automatically map findings, edit a report that has a Metasploit connection, t
 
 ## Troubleshooting
 
-* msfprcd without SSL is NOT supported. You must need the --ssl when starting msfrpc.
-* Do not use "load msgrpc", instead launch via the command line tool msfrpcd
+* msfprcd without SSL is NOT supported. You must provide the --ssl switch when starting msfrpcd.
+* Do not use "load msgrpc" within msfconsole, instead launch via the command line tool msfrpcd.
 * Use only supported Ruby versions. (currently 2.1.5, other versions have been known to break msf rpc functionality)
 * Before submitting an issue, make sure you have verified traffic with tcpdump/wireshark, and confirm your Ruby version.
 
