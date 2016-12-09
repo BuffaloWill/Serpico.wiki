@@ -5,6 +5,7 @@ Parsing by assessment type in a report is a common function. The meta language c
 † translate(assessment_type,$up,$low)=translate('External',$up,$low) †
 FINDINGS
 ¥
+∆
 ```
 
 To perform the same function inside of a table:
