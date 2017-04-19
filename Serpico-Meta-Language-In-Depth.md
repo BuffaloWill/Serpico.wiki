@@ -129,6 +129,8 @@ Formatting can also be applied to a UDV. For example, say my UDV is called appen
 ∆
 ```
 
+### Finding Components 
+
 The following are the components of a finding that are accessible. For example in:
 ```
 ¬report/findings_list/findings¬
