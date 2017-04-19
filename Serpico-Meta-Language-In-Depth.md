@@ -117,6 +117,17 @@ __∆__ - End for each
 
 __¥__ - End if statement
 
+### UDV Formatting
+Formatting can also be applied to a UDV. For example, say my UDV is called appendix:
+```
+¬report/udv¬
+¬appendix/paragraph¬ 
+µCONDITIONALµ π.π
+ƒcodeƒ π.π
+ƒitalicsƒ π.π
+÷ π.π ≠
+∆
+```
 
 The following are the components of a finding that are accessible. For example in:
 ```
