@@ -157,4 +157,6 @@ references
 risk
 affected_hosts
 presentation_points
+assessment_end_date
+assessment_start_date
 ```
