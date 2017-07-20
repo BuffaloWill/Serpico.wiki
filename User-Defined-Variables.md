@@ -56,12 +56,12 @@ _DREAD_
 * 10 - 20 : low
 * 0 - 10 : informational
 
-_CVSSv2 (total score used)
+_CVSSv2 (total score used)_
 * 7+ : high
 * 4 - 6.9 : moderate
 * 0 - 3.9 : low
 
-_CVSSv3 (total score used)
+_CVSSv3 (total score used)_
 * 9+ : critical
 * 7 - 8.9 : high
 * 4 - 6.9 : moderate
