@@ -29,3 +29,49 @@ Value: 192.168.1.0/24
 ```
 
 Go into your report template and add §ip_range§ where this range should appear. The ips will be inserted when the report is generated.
+
+### Reserved UDVs 
+The following are reserved UDVs
+
+- Findings totals: 
+
+When the report is generated Serpico tallies the total number of critical, high, moderate, low, and informational findings depending on your scoring algorithm. This is useful for the report because you can add these totals to different sections (e.g. the executive summary) without having to calculate them yourself.
+
+The UDVs are:
+
+§critical_tally§ : Total number of critical findings
+
+§high_tally§ : Total number of high findings
+
+§moderate_tally§ : Total number of moderate findings
+
+§low_tally§ : Total number of low findings
+
+§informational_tally§ : Total number of informational findings
+
+_DREAD_
+* 40+ : critical
+* 30 - 40 : high
+* 20 - 30 : moderate
+* 10 - 20 : low
+* 0 - 10 : informational
+
+_CVSSv2 (total score used)
+* 7+ : high
+* 4 - 6.9 : moderate
+* 0 - 3.9 : low
+
+_CVSSv3 (total score used)
+* 9+ : critical
+* 7 - 8.9 : high
+* 4 - 6.9 : moderate
+* 0 - 3.9 : low
+
+_risk and riskmatrix_
+* 4:critical
+* 3:high
+* 2:moderate
+* 1:low
+* 0:informational
+
+
