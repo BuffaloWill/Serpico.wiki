@@ -159,4 +159,8 @@ affected_hosts
 presentation_points
 assessment_end_date
 assessment_start_date
+
+For CVSSv2, CVSSv3:
+c2_vs - CVSSv2 vector string
+c3_vs - CVSSv2 vector string
 ```
