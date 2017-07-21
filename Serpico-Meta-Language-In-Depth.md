@@ -148,6 +148,7 @@ discoverability
 effort
 type
 dread_total
+cvss_total
 overview
 poc
 remediation
@@ -164,3 +165,29 @@ For CVSSv2, CVSSv3:
 c2_vs - CVSSv2 vector string
 c3_vs - CVSSv2 vector string
 ```
+
+### Example Sets
+
+Here are some example markup for pulling information into your reports.
+
+For CVSS Ratings:
+
+```
+¬report/findings_list/findings:::cvss_total>=9¬
+```
+
+This will create a repeating table of findings that have a cvss_total over 9 (Critical) Rating.
+
+```
+¬report/findings_list/findings:::cvss_total>=7:::cvss_total<9¬
+```
+
+This will create a repeating table of fidnigns that have a cvss_total from 7 to 9 (High) Rating.
+
+To filter what type of findings you want displayed, here is a more advanced listing of findings:
+
+```
+¬report/findings_list/findings:::cvss_total>0:::cvss_total<4:::translate(type,$up,$low)!=translate('Administrative',$up,$low):::translate(type,$up,$low)!=translate('Technical',$up,$low):::translate(type,$up,$low)!=translate('Physical',$up,$low)¬
+```
+
+This would list all the CVSS findings that are from 0 to 4 (Low) and filter out findings that are listed under the category of Administrative, Technical, or Physical.
