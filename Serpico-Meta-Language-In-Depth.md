@@ -117,6 +117,10 @@ __∆__ - End for each
 
 __¥__ - End if statement
 
+### String Comparison
+
+__√__ - String Comparison Operator. Detail here: https://github.com/SerpicoProject/Serpico/wiki/Parsing-by-Assessment-Type-or-Performing-a-String-Comparison-in-a-Report
+
 ### UDV Formatting
 Formatting can also be applied to a UDV. For example, say my UDV is called appendix:
 ```
