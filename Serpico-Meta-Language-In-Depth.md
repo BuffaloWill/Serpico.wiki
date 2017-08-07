@@ -186,7 +186,7 @@ This will create a repeating table of findings that have a cvss_total over 9 (Cr
 ¬report/findings_list/findings:::cvss_total>=7:::cvss_total<9¬
 ```
 
-This will create a repeating table of fidnigns that have a cvss_total from 7 to 9 (High) Rating.
+This will create a repeating table of findigns that have a cvss_total from 7 to 9 (High) Rating.
 
 To filter what type of findings you want displayed, here is a more advanced listing of findings:
 
@@ -195,3 +195,22 @@ To filter what type of findings you want displayed, here is a more advanced list
 ```
 
 This would list all the CVSS findings that are from 0 to 4 (Low) and filter out findings that are listed under the category of Administrative, Technical, or Physical.
+
+### Reporting Components 
+
+The following are the components of a report that are accessible. For example, ΩFULL_COMPANY_NAMEΩ.
+```
+consultant_name
+consultant_company
+consultant_phone
+consultant_email
+contact_name
+contact_phone
+contact_email
+contact_city
+contact_address
+contact_zip
+full_company_name
+short_company_name
+company_website
+```
