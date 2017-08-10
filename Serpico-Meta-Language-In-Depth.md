@@ -214,3 +214,11 @@ full_company_name
 short_company_name
 company_website
 ```
+
+### Variables in Headers/Footers of a document
+
+The following meta characters are supported in the header or footer of a document:
+```
+Ω
+§
+```
