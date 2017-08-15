@@ -61,4 +61,42 @@ To automatically map findings, edit a report that has a Metasploit connection, t
 * Use only supported Ruby versions. (currently 2.1.5, other versions have been known to break msf rpc functionality)
 * Before submitting an issue, make sure you have verified traffic with tcpdump/wireshark, and confirm your Ruby version.
 
+### Reporting on Services from Scans
 
+In your template you can
+
+- Insert services that were discovered during the assessment :
+```æreport/services/serviceæ ∞host∞ | ∞port∞ | ∞name∞ | ∞info∞```
+
+- Insert hosts that were discovered during the assessment :
+```æreport/services/serviceæ ∞address∞ | ∞os_name∞ | ∞info∞```
+
+- Insert number of telnet port found into the template :
+```πcount(report/services/service/port[text()='23'])π```
+
+Here's the full data accessible :
+
+¬report/hosts/host¬
+created_at
+address
+mac
+namestate
+os_name
+os_flavor
+os_sp
+os_lang
+updated_at
+purpose
+info
+∆
+
+¬report/services/service¬
+host
+created_at
+updated_at
+port
+proto
+state
+name
+info
+∆
