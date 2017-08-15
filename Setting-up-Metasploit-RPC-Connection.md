@@ -61,7 +61,7 @@ To automatically map findings, edit a report that has a Metasploit connection, t
 * Use only supported Ruby versions. (currently 2.1.5, other versions have been known to break msf rpc functionality)
 * Before submitting an issue, make sure you have verified traffic with tcpdump/wireshark, and confirm your Ruby version.
 
-### Reporting on Services from Scans
+## Reporting on Services from the Metasploit database
 
 In your template you can
 
