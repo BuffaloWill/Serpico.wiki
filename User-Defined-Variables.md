@@ -2,7 +2,9 @@ User Defined Variables give the ability to add global variables to a report. For
 
 > 192.168.1.0/24
 
-There are two ways to do this:
+[User Defined Objects](https://github.com/SerpicoProject/Serpico/wiki/User-Defined-Objects) are also available, which allow a more structured version of UDV's
+
+There are two ways to add a UDV:
 
 ### Adding a UDV Through the UI
 Go to Report > Additional Features > Edit User Defined Variables and add 
