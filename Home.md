@@ -7,4 +7,4 @@
 
 [Uploading a Report Template](https://youtu.be/SQ9qsSOD5qg)
 
-[Basic Functionality (Deprecated)](https://www.youtube.com/watch?v=G_qYcL4ynSc)
+[Basic Functionality (Older)](https://www.youtube.com/watch?v=G_qYcL4ynSc)
