@@ -54,7 +54,7 @@ Skip to the bottom for easy cut and paste.
 
   If you didn't note the administrator password during the build you will want to change the admin pass first:
 
-  ``` ruby scripts/manager_users.rb -u administrator -p MYPASSWORD ```
+  ``` ruby scripts/manage_users.rb -u administrator -p MYPASSWORD ```
 
   Start Serpico
 
