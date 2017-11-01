@@ -15,7 +15,7 @@ Example:
 For more information review {{ https://www.owasp.org/index.php/XSS_(Cross_Site_Scripting)_Prevention_Cheat_Sheet }}
 >
 
-##\<\<CUSTOMER\>\>
+## \<\<CUSTOMER\>\>
 
 If you place \<\<CUSTOMER\>\> in a finding the customer name will be substituted in the finding. This is particularly helpful in the Templated Findings. 
 
