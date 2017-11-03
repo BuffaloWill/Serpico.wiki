@@ -7,4 +7,8 @@
 
 [Uploading a Report Template](https://youtu.be/SQ9qsSOD5qg)
 
+[Using Finding Markup](https://youtu.be/Z41Aa0SXnEA)
+
+[VulnDB: Importing 75+ Findings Into Your Database](https://youtu.be/zGzQKSDijbo)
+
 [Basic Functionality (Older)](https://www.youtube.com/watch?v=G_qYcL4ynSc)
