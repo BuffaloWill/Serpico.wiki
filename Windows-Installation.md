@@ -1,4 +1,4 @@
-1. Download the Ruby 2.1.8 RailsInstaller from http://railsinstaller.org/en/ and run it.
+1. Download the Ruby 2.3.3 RailsInstaller from http://railsinstaller.org/en/ and run it.
 
 2. Open up "Command Prompt with Ruby" in the Start Menu or from the Apps List
 
