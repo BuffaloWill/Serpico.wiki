@@ -10,7 +10,7 @@ renders as:
 Acme Corporation
 ```
 
-__§__ - A User Defined Variable. These can be added by the user through UI. A user defined variable is very useful for adding your own variables to a report.
+__§__ - A User Defined Variable. These can be added by the user through UI. A user defined variable is very useful for adding your own variables to a report. Please note that the name you chose for your user defined variable needs to be lower cased.  
 ```
 §my_executive_summary§
 
@@ -167,7 +167,7 @@ assessment_start_date
 
 For CVSSv2, CVSSv3:
 c2_vs - CVSSv2 vector string
-c3_vs - CVSSv2 vector string
+c3_vs - CVSSv3 vector string
 ```
 
 ### Example Sets
