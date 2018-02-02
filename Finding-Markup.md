@@ -15,13 +15,13 @@ Example:
 For more information review {{ https://www.owasp.org/index.php/XSS_(Cross_Site_Scripting)_Prevention_Cheat_Sheet }}
 >
 
-## \<\<CUSTOMER\>\>
+## Substitution variables
 
-If you place \<\<CUSTOMER\>\> in a finding the customer name will be substituted in the finding. This is particularly helpful in the Templated Findings. 
+Substitution variable are supported in findings. This is particularly helpful in the Templated Findings. 
 
 Example:
 > 
-Overall \<\<CUSTOMER\>\> was found to have a strong... 
+Overall \<\<SHORT_COMPANY_NAME\>\> was found to have a strong... 
 >
 
 Will generate the following inside of a report: 
