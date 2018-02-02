@@ -35,7 +35,7 @@ The following gif shows the upload of a directory of screenshots and inserting i
 - Screenshots only work in Microsoft Word; LibreOffice is not supported
 - The description must end in .png or .jpg. This is done so that MS can understand how to interpret the file.
 
-### Inserting intor report
+### Inserting into report
 
 The " ツ " can be used to insert your screenshots directly into your report. i.e, If you uploaded an attachment named "logo.png", you can write ツlogo.pngツ in your report, and the screenshot will be inserted.
 
