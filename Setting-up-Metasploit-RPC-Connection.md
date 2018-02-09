@@ -71,13 +71,15 @@ In your template you can
 - Insert hosts that were discovered during the assessment :
 ```æreport/services/serviceæ ∞address∞ | ∞os_name∞ | ∞info∞```
 
-- Insert number of telnet port found into the template :
-`†report/services/service/port[text() = '161']†`
-`We found SNMP services, so we did the following test on it :`
-`//your test`
-`¥`
+- Insert number of telnet port found into the template : 
+```πcount(report/services/service/port[text()='23'])π```
 
 - Test if a port was found, and display the test you usually do on this port :
+```†report/services/service/port[text() = '161']†```
+```We found SNMP services, so we did the following test on it :```
+```//your test```
+```¥```
+
 Here's the full data accessible :
 
 ¬report/hosts/host¬
