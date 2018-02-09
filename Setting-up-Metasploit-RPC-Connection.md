@@ -72,10 +72,11 @@ In your template you can
 ```æreport/services/serviceæ ∞address∞ | ∞os_name∞ | ∞info∞```
 
 - Insert number of telnet port found into the template :
-†report/services/service/port[text() = '161']†
-We found SNMP services, so we did the following test on it :
-//your test
-¥
+`†report/services/service/port[text() = '161']†`
+`We found SNMP services, so we did the following test on it :`
+`//your test`
+`¥`
+
 - Test if a port was found, and display the test you usually do on this port :
 Here's the full data accessible :
 
