@@ -1,4 +1,4 @@
-The Metasploit RPC allows you to display hosts and vulnerabilities from the Metasploit database within Serpico. Once setup, you can automatically map vulnerabilities from a workspace into your Serpico report.
+The Metasploit RPC allows you to display hosts, services and vulnerabilities from the Metasploit database within Serpico. Once setup, you can automatically map vulnerabilities from a workspace into your Serpico report. The hosts and services in the metasploit database can also be used in your report, for exemple as an appendice.
 
 ### Enable Vulnerability Mapping feature
 
@@ -72,8 +72,11 @@ In your template you can
 ```æreport/services/serviceæ ∞address∞ | ∞os_name∞ | ∞info∞```
 
 - Insert number of telnet port found into the template :
-```πcount(report/services/service/port[text()='23'])π```
-
+†report/services/service/port[text() = '161']†
+We found SNMP services, so we did the following test on it :
+//your test
+¥
+- Test if a port was found, and display the test you usually do on this port :
 Here's the full data accessible :
 
 ¬report/hosts/host¬
