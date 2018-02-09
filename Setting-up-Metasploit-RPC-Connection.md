@@ -74,35 +74,35 @@ In your template you can
 - Insert number of telnet port found into the template : 
 ```πcount(report/services/service/port[text()='23'])π```
 
-- Test if a port was found, and display the test you usually do on this port :
-```†report/services/service/port[text() = '161']†```
-```We found SNMP services, so we did the following test on it :```
-```//your test```
-```¥```
+- Test if a port was found, and display the test you usually do on this port :  
+```†report/services/service/port[text() = '161']†```  
+```We found SNMP services, so we did the following test on it :```  
+```//your test```  
+```¥```  
 
 Here's the full data accessible :
 
-¬report/hosts/host¬
-created_at
-address
-mac
-namestate
-os_name
-os_flavor
-os_sp
-os_lang
-updated_at
-purpose
-info
-∆
+¬report/hosts/host¬  
+created_at  
+addres  
+mac  
+namestate  
+os_name  
+os_flavor  
+os_sp  
+os_lang  
+updated_at  
+purpose  
+info  
+∆  
 
-¬report/services/service¬
-host
-created_at
-updated_at
-port
-proto
-state
-name
-info
-∆
+¬report/services/service¬  
+host  
+created_at  
+updated_at  
+port  
+proto  
+state  
+name  
+info  
+∆  
