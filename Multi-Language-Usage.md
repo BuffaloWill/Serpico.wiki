@@ -1,4 +1,4 @@
-Serpico supports multiple languages. To use this functionality:
+Serpico supports multiple languages (internationalization). To use this functionality:
 
 - Add an additional language in the configuration file. This feature will not appear in the UI without first adding an additional language. Note, spaces will be removed and it's best not to include them. Save the configuration and restart.
 
