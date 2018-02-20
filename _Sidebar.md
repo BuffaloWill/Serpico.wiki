@@ -9,6 +9,7 @@
   * [Inserting Screenshots] (https://github.com/SerpicoProject/Serpico/wiki/Inserting-Screenshots)
   * [Parsing by Assessment Type or String Comparison in a Report] (https://github.com/SerpicoProject/Serpico/wiki/Parsing-by-Assessment-Type-or-Performing-a-String-Comparison-in-a-Report)
   * [Plug-Ins] (https://github.com/SerpicoProject/Serpico/wiki/Plug-ins)
+  * [Internationalization; Multi-Language Usage] (https://github.com/SerpicoProject/Serpico/wiki/Multi-Language-Usage)
 * Advanced
   * [Serpico Meta Language] (https://github.com/SerpicoProject/Serpico/wiki/Serpico-Meta-Language-In-Depth)
   * [User Defined Variables] (https://github.com/SerpicoProject/Serpico/wiki/User-Defined-Variables) 
