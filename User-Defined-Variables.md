@@ -41,6 +41,8 @@ When the report is generated Serpico tallies the total number of critical, high,
 
 The UDVs are:
 
+§total_tally§ : Total number of findings
+
 §critical_tally§ : Total number of critical findings
 
 §high_tally§ : Total number of high findings
