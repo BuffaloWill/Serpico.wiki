@@ -8,7 +8,7 @@ Process for creating an UDO:
 
 ![image](https://user-images.githubusercontent.com/3451172/29925866-f64a2a84-8e61-11e7-9cb4-2d342e9d53a5.png)
 
-- The user can know create UDO from this template, for a given report
+- The user can now create UDO from this template, for a given report
 
 ![image](https://user-images.githubusercontent.com/3451172/29926002-6845ab54-8e62-11e7-8c92-29d8ed7da310.png)
 
