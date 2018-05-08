@@ -2,7 +2,7 @@
 
 Plug-ins are a lightweight means of prototyping functionality or accessing data installed in Serpico.
 
-The officially supported plug-ins are in the [SerpicoPlugins](https://github.com/SerpicoProject/SerpicoPlugins) project. The [wiki for this project](https://github.com/SerpicoProject/SerpicoPlugins/wiki) has up to date documentation. 
+The officially supported plug-ins are in the [SerpicoPlugins](https://github.com/SerpicoProject/SerpicoPlugins) project. The [wiki for this project](https://github.com/SerpicoProject/SerpicoPlugins/wiki/Main-Page) has up to date documentation. 
 
 # Installation
 
