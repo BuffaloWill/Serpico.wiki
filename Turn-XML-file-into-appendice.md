@@ -18,4 +18,4 @@ Results:
 
 ![image](https://user-images.githubusercontent.com/3451172/40302091-55303510-5cee-11e8-808f-6ac9bf37bd22.png)
 
-This can be done for any tool that export its output in xml format, although it would be easy to extent this capability for file in json, csv, and such.
+This can be done for any tool that export its output in xml format.
