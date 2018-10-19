@@ -12,7 +12,8 @@
   * [Internationalization; Multi-Language Usage](https://github.com/SerpicoProject/Serpico/wiki/Multi-Language-Usage)
 * Advanced
   * [Serpico Meta Language](https://github.com/SerpicoProject/Serpico/wiki/Serpico-Meta-Language-In-Depth)
-  * [User Defined Variables](https://github.com/SerpicoProject/Serpico/wiki/User-Defined-Variables) 
+  * [User Defined Variables](https://github.com/SerpicoProject/Serpico/wiki/User-Defined-Variables)
+  * [User Defined Objects](https://github.com/SerpicoProject/Serpico/wiki/User-Defined-Objects)
   * [Finding Markup](https://github.com/SerpicoProject/Serpico/wiki/Finding-Markup)
   * [Turn XML file into appendice](https://github.com/SerpicoProject/Serpico/wiki/Turn-XML-file-into-appendice)
 * Automation
