@@ -9,7 +9,7 @@ There are a few different scenarios when running Serpico via Docker. Hopefully t
 4. I want to delete my existing Serpico data and start over (i.e. Developer play)
 5. Configure existing Serpico
 6. Building a branded Serpico for your company
-7. I don't want to use DockerHub
+7. [More Detailed Docker Info](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#docker-details)
 
 ## Scared
 
@@ -64,7 +64,7 @@ If you stop your instance of Serpico, you can easily restart it with:
 docker start serpico
 ```
 
-## No DockerHub
+## Docker Details
 The included `Dockerfile` allows to run Serpico inside docker from any system
 that supports containers.
 
