@@ -5,12 +5,14 @@ There are a few different scenarios when running Serpico via Docker. Hopefully t
 0. [Help Me, I am scared of Docker](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#scared)
 1. [Install Serpico for the first time](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#install-serpico-for-the-first-time)
 2. [I stopped my running Docker instance, how do I restart Serpico without destroying data?](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#Restart-Serpico)
-3. I want to pull down the newest version (i.e. update) of Serpico
-4. I want to delete my existing Serpico data and start over (i.e. Developer play)
-5. Configure existing Serpico
-6. Building a branded Serpico for your company
-7. [More Detailed Docker Info](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#docker-details)
-8. Backing up your data
+3. Updating Serpico from an existing container
+4. Updating Serpico from an existing developer build
+5. Updating Serpico from an existing binary installation
+6. I want to delete my existing Serpico data and start over (i.e. Developer play)
+7. Configure existing Serpico
+8. Building a branded Serpico for your company
+9. [More Detailed Docker Info](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#docker-details)
+10. Backing up your data
 
 ## Scared
 
@@ -66,7 +68,40 @@ If you stop your instance of Serpico, you can easily restart it with:
 docker start serpico
 ```
 
-## Updating Serpico from existing Docker container
+## Updating Serpico from an existing container
+
+First, make sure you have backed up all of your data. You can use docker's cp command to store your data in a safe place (e.g. `docker cp serpico:/Serpico my_local_backup_dir`)
+
+1. Change directories to an existing Serpico installation. For example, you should have a db directory,etc. 
+2. Stop your running Serpico container and change it's name. Below I assume your container name is `serpico`. Changing the name is important:
+```
+docker stop serpico
+docker rename serpico serpico_old
+```
+3. Copy the existing configuration files into your present directory:
+```
+docker cp serpico_old:/Serpico/cert.pem .
+docker cp serpico_old:/Serpico/key.pem .
+docker cp serpico_old:/Serpico/config.json .
+docker cp serpico_old:/Serpico/templates/ .
+```
+4. Create the new container. *Note, the template directory is now mounted*.
+```
+docker create --name serpico -p 8443:8443 \ 
+-v"$(pwd)/templates":/Serpico/templates \
+-v"$(pwd)/db":/Serpico/db -v"$(pwd)/tmp":/Serpico/tmp \
+-v"$(pwd)/attachments":/Serpico/attachments \
+-it serpico/serpico
+```
+5. Copy over your configuration files and start Serpico:
+```
+sudo docker cp cert.pem serpico:/Serpico/
+sudo docker cp key.pem  serpico:/Serpico/
+sudo docker cp config.json serpico:/Serpico/
+sudo docker cp templates serpico:/Serpico/templates/
+sudo docker start serpico
+```
+You should be good to go. 
 
 ## Docker Details
 The included `Dockerfile` allows to run Serpico inside docker from any system
