@@ -103,8 +103,8 @@ sudo docker start serpico
 ```
 You should be good to go. 
 
-## Docker Details
-The included `Dockerfile` allows to run Serpico inside docker from any system
+## Docker Developer Information
+The included `Dockerfile` allows you to run Serpico inside docker from any system
 that supports containers.
 
 By default, Serpico listens on 8443, you can expose it as `443` if you would
