@@ -33,3 +33,41 @@ ruby serpico.rb
 Note: A new cert is created on first use. To add your own, just add it to the root directory.
 
 Point your browser to https://127.0.0.1:8443 (or whatever port you assigned) to start using.
+
+## Post-Installation Releases : Depending on OS
+
+### Kali/Ubuntu/Debian
+
+Initialize the database:
+```
+/opt/Serpico/init_serpico.sh
+```
+
+And then start Serpico:
+```
+/opt/Serpico/start_serpico.sh
+```
+
+### OS X
+
+Initialize the database:
+```
+/Users/Shared/Serpico/init_serpico.sh
+```
+
+Start Serpico:
+```
+/Users/Shared/Serpico/start_serpico.sh
+```
+
+### Windows
+
+Initialize the database:
+```
+C:\Serpico\init_serpico.bat
+```
+
+Start Serpico:
+```
+C:\Serpico\start_serpico.bat
+```
