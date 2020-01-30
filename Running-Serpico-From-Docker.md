@@ -58,7 +58,7 @@ docker pull serpico/serpico
 
 3. Start Serpico inside your directory; this is where your database will be stored
 ```
-docker run --name serpico -p 8443:8443 -v"$(pwd)":/Serpico/db -it serpico/serpico
+sudo docker run --name serpico -p 8443:8443 -v"$(pwd)":/Serpico/db -it serpico/serpico:release-1.3.1.0
 ```
 
 If you stop your instance of Serpico, you can easily restart it with:
