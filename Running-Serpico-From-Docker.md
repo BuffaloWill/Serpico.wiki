@@ -4,12 +4,13 @@ There are a few different scenarios when running Serpico via Docker. Hopefully t
 
 0. [Help Me, I am scared of Docker](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#scared)
 1. [Install Serpico for the first time](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#install-serpico-for-the-first-time)
-2. I stopped my running Docker instance, how do I restart Serpico without destroying data?
+2. [I stopped my running Docker instance, how do I restart Serpico without destroying data?](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#Restart-Serpico)
 3. I want to pull down the newest version (i.e. update) of Serpico
 4. I want to delete my existing Serpico data and start over (i.e. Developer play)
 5. Configure existing Serpico
 6. Building a branded Serpico for your company
 7. [More Detailed Docker Info](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#docker-details)
+8. Backing up your data
 
 ## Scared
 
@@ -58,6 +59,13 @@ docker pull serpico/serpico
 ```
 docker run --name serpico -p 8443:8443 -v"$(pwd)":/Serpico/db -it serpico
 ```
+
+If you stop your instance of Serpico, you can easily restart it with:
+```
+docker start serpico
+```
+
+## Restart Serpico
 
 If you stop your instance of Serpico, you can easily restart it with:
 ```
