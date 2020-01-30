@@ -46,7 +46,7 @@ cd SERPICO
 
 2. Pull the down the Serpico docker container and Start Serpico inside your directory; this is where your database and data will be stored.
 ```
-sudo docker run --name serpico -p 8443:8443 -v"$(pwd)/db":/Serpico/db -v"$(pwd)/tmp":/Serpico/tmp -v"$(pwd)/templates":/Serpico/templates -v"$(pwd)/attachments":/Serpico/attachments -it serpico/serpico
+docker run --name serpico -p 8443:8443 -v"$(pwd)/db":/Serpico/db -v"$(pwd)/tmp":/Serpico/tmp -v"$(pwd)/templates":/Serpico/templates -v"$(pwd)/attachments":/Serpico/attachments -it serpico/serpico
 ```
 
 If you stop your instance of Serpico, you can easily restart it with:
