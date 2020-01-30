@@ -1,7 +1,7 @@
 ### Building Serpico
 Serpico is written in Ruby using Sinatra, Bootstrap, and Haml. Installation should be easy:
 
-- You will need a copy of Ruby. RVM is suggested (https://rvm.io/rvm/install). ruby version 2.3.5 is supported.
+- You will need a copy of Ruby. RVM is suggested (https://rvm.io/rvm/install). ruby version 2.3.3 is supported.
 
 ```
 rvm install 2.3.3
