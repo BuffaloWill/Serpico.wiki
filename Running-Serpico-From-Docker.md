@@ -37,7 +37,7 @@ That is it for now, we can add more as people need help.
 ## Install Serpico for the first time
 
 1. Create a working directory for your Serpico instance.
-This command will be agnostic to your OS, but assuming Linux:
+This command will be specific to your OS, but assuming Linux:
 
 ```
 mkdir SERPICO
