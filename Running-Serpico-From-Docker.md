@@ -65,6 +65,8 @@ If you stop your instance of Serpico, you can easily restart it with:
 docker start serpico
 ```
 
+4. Open up a web browser and start using Serpico; https://localhost:8443/
+
 ## Restart Serpico
 
 If you stop your instance of Serpico, you can easily restart it with:
