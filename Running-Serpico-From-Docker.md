@@ -44,21 +44,21 @@ mkdir SERPICO
 cd SERPICO
 ```
 
-2. Pull the official release down to your system. You can follow our official [release cycle](https://github.com/SerpicoProject/Serpico/releases): 
+2. Pull the official release down to your system. The new release can be pulled with the following command: 
 
 ```
-docker pull serpico/serpico:release-1.3.1.0
+docker pull serpico/serpico
 ```
 
-Or the newest version in the master branch:
+Or a specific version:
 
 ```
-docker pull serpico/serpico 
+docker pull serpico/serpico:release-1.3.1.0 
 ```
 
 3. Start Serpico inside your directory; this is where your database will be stored
 ```
-sudo docker run --name serpico -p 8443:8443 -v"$(pwd)":/Serpico/db -it serpico/serpico:release-1.3.1.0
+sudo docker run --name serpico -p 8443:8443 -v"$(pwd)":/Serpico/db -it serpico/serpico
 ```
 
 If you stop your instance of Serpico, you can easily restart it with:
