@@ -4,15 +4,14 @@ There are a few different scenarios when running Serpico via Docker. Hopefully t
 
 0. [Help Me, I am scared of Docker](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#scared)
 1. [Install Serpico for the first time](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#install-serpico-for-the-first-time)
-2. [I stopped my running Docker instance, how do I restart Serpico without destroying data?](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#Restart-Serpico)
-3. [Updating Serpico from an existing container](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#updating-serpico-from-an-existing-container)
-4. Updating Serpico from an existing developer build
-5. Updating Serpico from an existing binary installation
-6. I want to delete my existing Serpico data and start over (i.e. Developer play)
-7. Configure existing Serpico
-8. Building a branded Serpico for your company
-9. [More Detailed Docker Info](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#docker-details)
-10. Backing up your data
+2. [Updating Serpico from an existing container](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#updating-serpico-from-an-existing-container)
+3. Updating Serpico from an existing developer build
+4. Updating Serpico from an existing binary installation
+5. I want to delete my existing Serpico data and start over (i.e. Developer play)
+6. Configure existing Serpico
+7. Building a branded Serpico for your company
+8. [More Detailed Docker Info](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#docker-details)
+9. Backing up your data
 
 ## Scared
 
@@ -60,13 +59,6 @@ docker start serpico
 ```
 
 3. Open up a web browser and start using Serpico; https://localhost:8443/
-
-## Restart Serpico
-
-If you stop your instance of Serpico, you can easily restart it with:
-```
-docker start serpico
-```
 
 ## Updating Serpico from an existing container
 
