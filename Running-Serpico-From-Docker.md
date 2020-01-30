@@ -1,5 +1,70 @@
-# Running Inside Docker
+# Scenarios
 
+There are a few different scenarios when running Serpico via Docker. Hopefully this wiki has one that fits your use case. If not, please create an issue or notify us in the Slack channel (e-mail support to access Slack).
+
+0. Help Me, I am scared of Docker
+1. Install Serpico for the first time
+2. I stopped my running Docker instance, how do I restart Serpico without destroying data?
+3. I want to pull down the newest version (i.e. update) of Serpico
+4. I want to delete my existing Serpico data and start over (i.e. Developer play)
+5. Configure existing Serpico
+6. Building a branded Serpico for your company
+7. I don't want to use DockerHub
+
+## Scared
+
+It's OK, I was you once. Docker is an incredible technology and worth understanding at least the basics of. Luckily to run Serpico you need to know very little Docker. The only prerequisite is that you have Docker installed on your system:
+
+https://docs.docker.com/install/
+
+There are a few commands to keep in mind.
+
+To check if your current Docker Serpico instance is running:
+
+```
+docker ps | grep -i serpico
+```
+
+If you don't see Serpico running (and you have already pulled the instance from DockerHub), restart it with:
+
+```
+docker start serpico
+```
+
+That is it for now, we can add more as people need help.
+
+## Install Serpico for the first time
+
+1. Create a working directory for your Serpico instance
+Obviously this command will be agnostic to your OS, but assuming Linux:
+```
+mkdir SERPICO
+cd SERPICO
+```
+
+2. Pull the official release down to your system. You can follow our official [release cycle](https://github.com/SerpicoProject/Serpico/releases): 
+
+```
+docker pull serpico/serpico:v1.3.1.0
+```
+
+Or the newest version in the master branch:
+
+```
+docker pull serpico/serpico 
+```
+
+3. Start Serpico inside your directory; this is where your database will be stored
+```
+docker run --name serpico -p 8443:8443 -v"$(pwd)":/Serpico/db -it serpico
+```
+
+If you stop your instance of Serpico, you can easily restart it with:
+```
+docker start serpico
+```
+
+## No DockerHub
 The included `Dockerfile` allows to run Serpico inside docker from any system
 that supports containers.
 
