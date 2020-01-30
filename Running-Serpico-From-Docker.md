@@ -46,7 +46,7 @@ cd SERPICO
 2. Pull the official release down to your system. You can follow our official [release cycle](https://github.com/SerpicoProject/Serpico/releases): 
 
 ```
-docker pull serpico/serpico:v1.3.1.0
+docker pull serpico/serpico:release-1.3.1.0
 ```
 
 Or the newest version in the master branch:
@@ -73,6 +73,8 @@ If you stop your instance of Serpico, you can easily restart it with:
 ```
 docker start serpico
 ```
+
+## Updating Serpico from existing Docker container
 
 ## Docker Details
 The included `Dockerfile` allows to run Serpico inside docker from any system
