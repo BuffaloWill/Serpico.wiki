@@ -5,7 +5,7 @@ There are a few different scenarios when running Serpico via Docker. Hopefully t
 0. [Help Me, I am scared of Docker](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#scared)
 1. [Install Serpico for the first time](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#install-serpico-for-the-first-time)
 2. [I stopped my running Docker instance, how do I restart Serpico without destroying data?](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#Restart-Serpico)
-3. Updating Serpico from an existing container
+3. [Updating Serpico from an existing container](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#updating-serpico-from-an-existing-container)
 4. Updating Serpico from an existing developer build
 5. Updating Serpico from an existing binary installation
 6. I want to delete my existing Serpico data and start over (i.e. Developer play)
