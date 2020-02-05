@@ -10,7 +10,7 @@ There are a few different scenarios when running Serpico via Docker. Hopefully t
 5. I want to delete my existing Serpico data and start over (i.e. Developer play)
 6. Configure existing Serpico
 7. Building a branded Serpico for your company
-8. [More Detailed Docker Info](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#docker-details)
+8. [More Detailed Docker Info](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker#docker-developer-information)
 9. Backing up your data
 
 ## Scared
