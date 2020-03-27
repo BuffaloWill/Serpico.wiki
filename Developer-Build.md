@@ -1,4 +1,6 @@
 ### Building Serpico
+Note: This documentation is out of date, you should follow [Docker installation](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker) to get started
+
 Serpico is written in Ruby using Sinatra, Bootstrap, and Haml. Installation should be easy:
 
 - You will need a copy of Ruby. RVM is suggested (https://rvm.io/rvm/install). ruby version 2.3.3 is supported.
